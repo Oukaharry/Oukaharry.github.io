@@ -340,11 +340,6 @@ h1,
   max-width: 11ch;
 }
 
-.aliases {
-  margin-top: 1rem;
-  font-size: 1.125rem;
-}
-
 .lede {
   margin-top: 1rem;
   max-width: 42rem;
@@ -808,6 +803,12 @@ textarea {
 
   .header-inner {
     flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand {
+    flex: 1 0 100%;
   }
 }
 

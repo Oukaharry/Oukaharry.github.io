@@ -19,7 +19,6 @@ PERSON = {
     "@type": "Person",
     "@id": BASE + "/#person",
     "name": "Harrison Odhiambo Ouka",
-    "alternateName": ["Harry Ouka", "Ouka Harry", "Harrison Ouka"],
     "jobTitle": "Software Developer",
     "url": BASE + "/",
     "email": "harryodhiambo17@gmail.com",
@@ -81,8 +80,8 @@ POSTS = [
     {
         "slug": "on-chart-trade-manager-mql4",
         "title": "Building an on-chart trade manager in MQL4",
-        "seo_title": "On-Chart MQL4 Trade Managers · Harry Ouka, Software Developer",
-        "description": "Harrison Odhiambo Ouka (Harry Ouka), a software developer, on the structure of TradeManagerEA: chart-object panels, magic numbers, partial closes, and pip sizes in MQL4.",
+        "seo_title": "On-Chart MQL4 Trade Managers · Harrison Odhiambo Ouka, Software Developer",
+        "description": "Harrison Odhiambo Ouka, a software developer, on the structure of TradeManagerEA: chart-object panels, magic numbers, partial closes, and pip sizes in MQL4.",
         "date": "2026-11-04",
         "excerpt": "How TradeManagerEA uses an on-chart panel, a magic number, and partial-close levels, and which close-price and pip-size details to check before extending it.",
         "file": "on-chart-trade-manager-mql4.html",
@@ -90,8 +89,8 @@ POSTS = [
     {
         "slug": "django-account-pairs",
         "title": "Pairing live and prop-firm accounts in Django",
-        "seo_title": "Django Account Pairs · Ouka Harry, Software Developer",
-        "description": "Ouka Harry (Harrison Odhiambo Ouka), software developer, on HedgePass Pro: Django models for live and prop accounts, Fernet encryption, and secrets that do not belong in git.",
+        "seo_title": "Django Account Pairs · Harrison Odhiambo Ouka, Software Developer",
+        "description": "Harrison Odhiambo Ouka, a software developer, on HedgePass Pro: Django models for live and prop accounts, Fernet encryption, and secrets that do not belong in git.",
         "date": "2026-11-08",
         "excerpt": "The Django models behind HedgePass Pro: live and prop account pairs, Fernet encryption of trading passwords, and what should never be committed beside them.",
         "file": "django-account-pairs.html",
@@ -222,7 +221,7 @@ def nav_html(current: str) -> str:
 def chrome(current: str, title: str, description: str, path: str, body: str, jsonld: str, robots: str = "index,follow,max-image-preview:large", og_type: str = "website", extra_head: str = "") -> str:
     canonical = BASE + path
     og_image = BASE + "/assets/og.png"
-    og_alt = "Harrison Odhiambo Ouka, software developer in Nairobi, also known as Harry Ouka and Ouka Harry."
+    og_alt = "Harrison Odhiambo Ouka, software developer in Nairobi."
     canonical_tag = f'<link rel="canonical" href="{canonical}" />' if robots.startswith("index") else ""
     return f"""<!DOCTYPE html>
 <html lang="en" class="no-js">
@@ -286,7 +285,7 @@ def chrome(current: str, title: str, description: str, path: str, body: str, jso
     <div class="wrap header-inner">
       <a class="brand" href="/">
         {LOGO}
-        <span class="brand-text">Harrison Ouka<small>Software Developer</small></span>
+        <span class="brand-text">Harrison Odhiambo Ouka<small>Software Developer</small></span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="menu-closed">Menu</span><span class="menu-open">Close</span></button>
       <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
@@ -305,7 +304,7 @@ def chrome(current: str, title: str, description: str, path: str, body: str, jso
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>Harrison Odhiambo Ouka · Harry Ouka · Ouka Harry · Software developer in Nairobi, Kenya.</p>
+      <p>Harrison Odhiambo Ouka · Software developer in Nairobi, Kenya.</p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="/about/">About</a>
         <a href="/projects/">Projects</a>
@@ -363,7 +362,6 @@ def home_body() -> str:
           <p class="kicker">Nairobi, Kenya</p>
           <p class="headline">Software Developer</p>
           <h1 id="home-title">Harrison Odhiambo Ouka</h1>
-          <p class="aliases">Also known as <strong>Harry Ouka</strong> and <strong>Ouka Harry</strong>.</p>
           <p class="lede">I build algorithmic trading tools in MQL4 and MQL5, and web applications in Python and Django. This site is the public home for that work: the repositories, and notes on how they are put together.</p>
           <div class="cta">
             <a class="button" href="/projects/">View projects</a>
@@ -373,7 +371,6 @@ def home_body() -> str:
         <aside class="id-card">
           <dl>
             <div><dt>Full name</dt><dd>Harrison Odhiambo Ouka</dd></div>
-            <div><dt>Also known as</dt><dd>Harry Ouka<br />Ouka Harry<br />Harrison Ouka</dd></div>
             <div><dt>Role</dt><dd>Software Developer</dd></div>
             <div><dt>Based in</dt><dd>Nairobi, Kenya</dd></div>
             <div><dt>Email</dt><dd><a href="mailto:harryodhiambo17@gmail.com">harryodhiambo17@gmail.com</a></dd></div>
@@ -427,7 +424,7 @@ def about_body() -> str:
     return """<div class="wrap">
       <header class="page-intro">
         <p class="kicker">About</p>
-        <h1>Harrison Odhiambo Ouka, known as Harry Ouka / Ouka Harry</h1>
+        <h1>Harrison Odhiambo Ouka</h1>
         <p class="lede">I am a software developer based in Nairobi, Kenya. I build algorithmic trading systems and web applications that support trading workflows.</p>
       </header>
       <div class="prose">
@@ -435,7 +432,7 @@ def about_body() -> str:
         <p>Two repositories carry the product work. <a href="https://github.com/Oukaharry/TradeManagerEA">TradeManagerEA</a> is a MetaTrader 4 expert advisor. It puts a GUI on the chart for placing trades, setting stop-loss and take-profit levels, and closing part of a position. <a href="https://github.com/Oukaharry/hedgepass-pro">HedgePass Pro</a> is a Django web application for prop-firm challenge hedging and trade management, with a client dashboard and account settings. A demo of that app is at <a href="https://hedgepass-pro.vercel.app">hedgepass-pro.vercel.app</a>.</p>
         <p>I have also completed software engineering coursework in C and Unix/Linux through the ALX program. Those repositories are public: <a href="https://github.com/Oukaharry/alx-low_level_programming">alx-low_level_programming</a>, <a href="https://github.com/Oukaharry/alx-system_engineering-devops">alx-system_engineering-devops</a>, and <a href="https://github.com/Oukaharry/CPointers">CPointers</a>. The earliest ALX repositories, from 2021, describe them as the first ones I published as an ALX student.</p>
         <p>I take freelance development work through my MQL5 profiles, <a href="https://www.mql5.com/en/users/_mrharry">_mrharry</a> and <a href="https://www.mql5.com/en/users/_harrison">_harrison</a>. The direct email is <a href="mailto:harryodhiambo17@gmail.com">harryodhiambo17@gmail.com</a>. I am also on <a href="https://www.linkedin.com/in/harrisonouka/">LinkedIn</a> and <a href="https://dev.to/harrisonouka">DEV</a>.</p>
-        <p>If you searched for Ouka Harry, Harry Ouka, or Harrison Odhiambo Ouka, you are in the right place. Those are my names. The work on this site is the work in those repositories, and the notes are written from reading them.</p>
+        <p>If you searched for Harrison Odhiambo Ouka, you are in the right place. The work on this site is the work in those repositories, and the notes are written from reading them.</p>
       </div>
       <section class="section" aria-labelledby="background-heading">
         <h2 id="background-heading">Education and work</h2>
@@ -490,7 +487,7 @@ def projects_body() -> str:
       <header class="page-intro">
         <p class="kicker">Projects</p>
         <h1>Projects by Harrison Odhiambo Ouka</h1>
-        <p class="lede">Software from the public GitHub account of Harry Ouka / Ouka Harry. Each card matches a repository that contains the work.</p>
+        <p class="lede">Software from the public GitHub account of Harrison Odhiambo Ouka. Each card matches a repository that contains the work.</p>
       </header>
       <div class="cards" style="margin-top:1.5rem">
         {cards}
@@ -524,7 +521,7 @@ def blog_index_body(loaded: list[dict]) -> str:
       <header class="page-intro">
         <p class="kicker">Blog</p>
         <h1>Notes from Harrison Odhiambo Ouka</h1>
-        <p class="lede">Technical notes by a software developer in Nairobi. Harry Ouka writes here about the MQL4, Django, and C work in the public repositories. Nothing on this list is a product announcement.</p>
+        <p class="lede">Technical notes by a software developer in Nairobi. I write here about the MQL4, Django, and C work in the public repositories. Nothing on this list is a product announcement.</p>
       </header>
       <ol class="post-list" style="margin-top:1.5rem">
         {"".join(items)}
@@ -537,7 +534,7 @@ def contact_body() -> str:
       <header class="page-intro">
         <p class="kicker">Contact</p>
         <h1>Contact Harrison Odhiambo Ouka</h1>
-        <p class="lede">Harry Ouka / Ouka Harry, software developer in Nairobi. Email is the reliable way to reach me. I also list GitHub, LinkedIn, DEV, and the MQL5 profiles I use for freelance development work.</p>
+        <p class="lede">I am a software developer in Nairobi. Email is the reliable way to reach me. I also list GitHub, LinkedIn, DEV, and the MQL5 profiles I use for freelance development work.</p>
       </header>
       <div class="contact-grid">
         <section class="panel" aria-labelledby="reach-heading">
@@ -668,7 +665,7 @@ def write_feeds(posts: list[dict]) -> None:
   <channel>
     <title>Harrison Odhiambo Ouka — Software Developer</title>
     <link>{BASE}/blog/</link>
-    <description>Technical notes by Harrison Odhiambo Ouka (Harry Ouka / Ouka Harry), a software developer in Nairobi, Kenya.</description>
+    <description>Technical notes by Harrison Odhiambo Ouka, a software developer in Nairobi, Kenya.</description>
     <language>en</language>
     <lastBuildDate>{updated}</lastBuildDate>
 {chr(10).join(items)}
@@ -678,7 +675,7 @@ def write_feeds(posts: list[dict]) -> None:
     atom = f"""<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Harrison Odhiambo Ouka — Software Developer</title>
-  <subtitle>Technical notes by Harrison Odhiambo Ouka (Harry Ouka / Ouka Harry), a software developer in Nairobi.</subtitle>
+  <subtitle>Technical notes by Harrison Odhiambo Ouka, a software developer in Nairobi.</subtitle>
   <link href="{BASE}/atom.xml" rel="self" />
   <link href="{BASE}/blog/" rel="alternate" />
   <id>{BASE}/blog/</id>
@@ -714,8 +711,8 @@ def write_sitemap(urls: list[str]) -> None:
 def write_manifest() -> None:
     manifest = {
         "name": "Harrison Odhiambo Ouka",
-        "short_name": "Harry Ouka",
-        "description": "Software developer in Nairobi, Kenya. Also known as Ouka Harry.",
+        "short_name": "Harrison Odhiambo Ouka",
+        "description": "Software developer in Nairobi, Kenya.",
         "start_url": "/",
         "display": "standalone",
         "background_color": "#f3efe6",
@@ -734,8 +731,8 @@ def main() -> None:
     pages = {
         "index.html": chrome(
             "/",
-            "Harrison Odhiambo Ouka (Harry Ouka) · Software Developer",
-            "Harrison Odhiambo Ouka, also known as Harry Ouka and Ouka Harry, is a software developer in Nairobi, Kenya. He builds MQL4/MQL5 trading tools and Python/Django web applications.",
+            "Harrison Odhiambo Ouka · Software Developer",
+            "Harrison Odhiambo Ouka is a software developer in Nairobi, Kenya. He builds MQL4/MQL5 trading tools and Python/Django web applications.",
             "/",
             home_body(),
             person_json(),
@@ -743,23 +740,23 @@ def main() -> None:
         "about/index.html": chrome(
             "/about/",
             "About Harrison Odhiambo Ouka · Software Developer",
-            "About Harrison Odhiambo Ouka (Harry Ouka / Ouka Harry), a software developer in Nairobi. BSc Computer Science; software developer at blueedgefinancial.com since 2020.",
+            "About Harrison Odhiambo Ouka, a software developer in Nairobi. BSc Computer Science; software developer at blueedgefinancial.com since 2020.",
             "/about/",
             about_body(),
             person_json(),
         ),
         "projects/index.html": chrome(
             "/projects/",
-            "Projects by Ouka Harry · Software Developer",
-            "Software projects by Harrison Odhiambo Ouka (Harry Ouka): TradeManagerEA for MetaTrader 4, the Django app HedgePass Pro, and ALX C and shell coursework.",
+            "Projects by Harrison Odhiambo Ouka · Software Developer",
+            "Software projects by Harrison Odhiambo Ouka: TradeManagerEA for MetaTrader 4, the Django app HedgePass Pro, and ALX C and shell coursework.",
             "/projects/",
             projects_body(),
             person_json(),
         ),
         "blog/index.html": chrome(
             "/blog/",
-            "Blog · Harry Ouka, Software Developer",
-            "Technical notes by software developer Harrison Odhiambo Ouka (Ouka Harry) on MQL4 trade managers, Django account models, and C pointers.",
+            "Blog · Harrison Odhiambo Ouka, Software Developer",
+            "Technical notes by software developer Harrison Odhiambo Ouka on MQL4 trade managers, Django account models, and C pointers.",
             "/blog/",
             blog_index_body(posts),
             person_json({
@@ -774,8 +771,8 @@ def main() -> None:
         ),
         "contact/index.html": chrome(
             "/contact/",
-            "Contact Harry Ouka · Software Developer",
-            "Contact software developer Harrison Odhiambo Ouka (Harry Ouka / Ouka Harry) in Nairobi at harryodhiambo17@gmail.com.",
+            "Contact Harrison Odhiambo Ouka · Software Developer",
+            "Contact software developer Harrison Odhiambo Ouka in Nairobi at harryodhiambo17@gmail.com.",
             "/contact/",
             contact_body(),
             person_json(),
@@ -783,7 +780,7 @@ def main() -> None:
         "404.html": chrome(
             "",
             "Page not found · Harrison Odhiambo Ouka, Software Developer",
-            "This page is not on the site of Harrison Odhiambo Ouka, a software developer in Nairobi also known as Harry Ouka and Ouka Harry.",
+            "This page is not on the site of Harrison Odhiambo Ouka, a software developer in Nairobi.",
             "/404.html",
             """<div class="wrap">
       <header class="page-intro">

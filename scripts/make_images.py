@@ -12,7 +12,6 @@ GREEN = (14, 92, 74)
 INK = (244, 239, 230)
 PAPER = (22, 20, 15)
 COPPER = (224, 162, 122)
-MUTED = (195, 187, 174)
 
 
 def font(path, size):
@@ -88,8 +87,7 @@ def make_og():
     draw.text((88, 120), "SOFTWARE DEVELOPER", font=sans, fill=COPPER)
     draw.text((88, 180), "Harrison Odhiambo", font=serif, fill=INK)
     draw.text((88, 258), "Ouka", font=serif_small, fill=INK)
-    draw.text((88, 360), "Harry Ouka   ·   Ouka Harry", font=sans_reg, fill=MUTED)
-    draw.text((88, 420), "Nairobi, Kenya", font=sans_reg, fill=INK)
+    draw.text((88, 360), "Nairobi, Kenya", font=sans_reg, fill=INK)
     draw.text((88, 530), "oukaharry.github.io", font=mono, fill=COPPER)
 
     # Mark in the corner

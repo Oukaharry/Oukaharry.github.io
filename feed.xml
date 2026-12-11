@@ -3,7 +3,7 @@
   <channel>
     <title>Harrison Odhiambo Ouka — Software Developer</title>
     <link>https://oukaharry.github.io/blog/</link>
-    <description>Technical notes by Harrison Odhiambo Ouka (Harry Ouka / Ouka Harry), a software developer in Nairobi, Kenya.</description>
+    <description>Technical notes by Harrison Odhiambo Ouka, a software developer in Nairobi, Kenya.</description>
     <language>en</language>
     <lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate>
     <item>
@@ -19,7 +19,7 @@
       <link>https://oukaharry.github.io/blog/django-account-pairs/</link>
       <guid isPermaLink="true">https://oukaharry.github.io/blog/django-account-pairs/</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Ouka Harry (Harrison Odhiambo Ouka), software developer, on HedgePass Pro: Django models for live and prop accounts, Fernet encryption, and secrets that do not belong in git.</description>
+      <description>Harrison Odhiambo Ouka, a software developer, on HedgePass Pro: Django models for live and prop accounts, Fernet encryption, and secrets that do not belong in git.</description>
       <author>harryodhiambo17@gmail.com (Harrison Odhiambo Ouka)</author>
     </item>
     <item>
@@ -27,7 +27,7 @@
       <link>https://oukaharry.github.io/blog/on-chart-trade-manager-mql4/</link>
       <guid isPermaLink="true">https://oukaharry.github.io/blog/on-chart-trade-manager-mql4/</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Harrison Odhiambo Ouka (Harry Ouka), a software developer, on the structure of TradeManagerEA: chart-object panels, magic numbers, partial closes, and pip sizes in MQL4.</description>
+      <description>Harrison Odhiambo Ouka, a software developer, on the structure of TradeManagerEA: chart-object panels, magic numbers, partial closes, and pip sizes in MQL4.</description>
       <author>harryodhiambo17@gmail.com (Harrison Odhiambo Ouka)</author>
     </item>
   </channel>
