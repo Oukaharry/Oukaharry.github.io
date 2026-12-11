@@ -1,6 +1,6 @@
 # Harrison Odhiambo Ouka
 
-Personal site and blog for **Harrison Odhiambo Ouka** (Harry Ouka / Ouka Harry), a software developer in Nairobi, Kenya.
+Personal site and blog for **Harrison Odhiambo Ouka**, a software developer in Nairobi, Kenya.
 
 GitHub Pages serves this repository from the `main` branch at [https://oukaharry.github.io](https://oukaharry.github.io). The site is plain HTML, CSS, and a small script. An empty `.nojekyll` file tells GitHub Pages to publish the files as they are.
 
